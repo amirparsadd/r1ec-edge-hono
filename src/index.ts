@@ -20,7 +20,7 @@ app.get(
 )
 
 app.get('/html', (c) => {
-  // This can also be achieved by importing an html file but it needs some rollup configs
+  // This can also be achieved by importing an html file but it needs some bundler configs
   return c.html(`
 <!DOCTYPE html>
 <html lang="en">

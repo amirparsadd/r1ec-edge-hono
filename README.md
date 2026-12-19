@@ -34,7 +34,7 @@ The main logic lives in `src/index.ts`
 npm run build
 ```
 
-This will generate a bundled `dist/index.js` using `rollup`, ready for edge deployment.
+This will generate a bundled `dist/index.js` using `rolldown`, ready for edge deployment.
 
 ### 4. Deploy with ArvanCloud CLI
 
